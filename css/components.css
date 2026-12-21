@@ -1,0 +1,215 @@
+/* ============================================================
+   COMPONENTS: header and nav, work metadata, footer, reveals, cursor
+   ============================================================ */
+
+/* header + nav */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px var(--pad);
+  background: var(--bg);
+  border-bottom: var(--px) solid var(--accent-2);
+}
+.logo {
+  display: inline-flex; /* keeps the dot attached to the word */
+  font-size: 36px;
+  line-height: 1;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+.logo span {
+  color: var(--accent);
+}
+#nav {
+  display: flex;
+  gap: 6px;
+}
+#nav a {
+  text-decoration: none;
+  color: var(--muted);
+  padding: 6px 14px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: 26px;
+  border: var(--px) solid transparent;
+}
+#nav a:hover {
+  color: var(--bg);
+  background: var(--accent-2);
+}
+#nav a[aria-current] {
+  color: var(--bg);
+  background: var(--accent);
+}
+.menu-btn {
+  display: none;
+  min-height: 44px;
+  padding: 0 20px;
+  border: var(--px) solid var(--accent-2);
+  background: var(--surface);
+  color: var(--text);
+  font: 400 24px var(--font);
+  cursor: pointer;
+}
+@media (max-width: 860px) {
+  .menu-btn {
+    display: block;
+    position: relative;
+    z-index: 60;
+  }
+  #nav {
+    position: fixed;
+    inset: 0;
+    background: var(--bg);
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 var(--pad);
+    gap: 8px;
+    clip-path: inset(0 0 100% 0);
+    visibility: hidden;
+    transition: clip-path 0.4s steps(8);
+    z-index: 55;
+  }
+  .menu-open #nav {
+    clip-path: inset(0);
+    visibility: visible;
+  }
+  #nav a {
+    font-size: clamp(48px, 14vw, 88px);
+    line-height: 1.1;
+    color: var(--text);
+    align-self: flex-start;
+    padding: 4px 16px;
+  }
+}
+
+/* work metadata */
+.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px 28px;
+  margin: 24px 0 0;
+}
+.meta div {
+  min-width: 0;
+  border-left: var(--px) solid var(--accent-2);
+  padding-left: 14px;
+}
+.meta dt {
+  font-size: 24px;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+.meta dd {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+  color: var(--text);
+}
+.work-title {
+  font-size: clamp(36px, 4vw, 56px);
+  text-shadow: 3px 3px 0 var(--accent-2);
+}
+
+/* footer + next link */
+.next {
+  display: block;
+  text-decoration: none;
+  padding: clamp(48px, 8vw, 120px) 0;
+  border-top: var(--px) solid var(--accent-2);
+}
+.next small {
+  color: var(--accent);
+  font-size: 28px;
+}
+.next span {
+  display: block;
+  font-size: clamp(56px, 11vw, 170px);
+  line-height: 0.9;
+  text-shadow: 6px 6px 0 var(--accent-2);
+  transition:
+    transform 0.4s steps(4),
+    color 0.2s steps(2);
+}
+.next:hover span,
+.next:focus-visible span {
+  transform: translateX(24px);
+  color: var(--accent);
+}
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 24px 0 40px;
+  border-top: var(--px) solid var(--line);
+  color: var(--muted);
+  font-size: 22px;
+}
+
+/* reveal on scroll (stepped, not smooth) */
+[data-reveal] {
+  opacity: 1;
+}
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.5s steps(5),
+    transform 0.5s steps(5);
+}
+.js [data-reveal].in {
+  opacity: 1;
+  transform: none;
+}
+
+/* custom cursor: a square pixel that grows into a label (pointer devices only) */
+.cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  background: var(--accent);
+  pointer-events: none;
+  z-index: 200;
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 400 26px var(--font);
+  color: var(--bg);
+  transition:
+    width 0.2s steps(3),
+    height 0.2s steps(3),
+    margin 0.2s steps(3),
+    opacity 0.2s;
+}
+.cursor.on {
+  opacity: 1;
+}
+.cursor.big {
+  width: 92px;
+  height: 56px;
+  margin: -28px 0 0 -46px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}

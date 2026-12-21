@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Audio editing | SIGNAL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="SIGNAL, home">
+        SIGNAL
+        <span>.</span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="images.html">Images</a>
+        <a href="video.html">Video</a>
+        <a href="audio.html" aria-current="page">Audio</a>
+        <a href="3d.html">3D</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="wrap page-head">
+        <h1>Audio editing</h1>
+        <p class="lead">
+          Nothing plays by itself. Press play on a track and watch the visualizer respond.
+        </p>
+      </div>
+      <div class="wrap">
+        <div class="viz">
+          <canvas id="viz" role="img" aria-label="Live audio visualizer"></canvas>
+          <p id="now" aria-live="polite">Press play on a track.</p>
+        </div>
+        <div class="stack">
+          <article class="track" data-title="Short Speech" data-reveal>
+            <h2 class="work-title">Short Speech</h2>
+            <audio controls preload="metadata" aria-label="Short Speech">
+              <source src="assets/audio/track1.wav" type="audio/wav" />
+            </audio>
+            <dl class="meta">
+              <div>
+                <dt>Concept</dt>
+                <dd>A short spoken message about the concept of final bosses in RPGs.</dd>
+              </div>
+              <div>
+                <dt>Tools and techniques</dt>
+                <dd>
+                  Software: Audacity. Noise reduction, EQ, and normalization.
+                </dd>
+              </div>
+              <div>
+                <dt>Work performed</dt>
+                <dd>
+                  Edited the speech, removed background noise, leveled the volume, and applied EQ to enhance clarity.
+                </dd>
+              </div>
+              <div>
+                <dt>Author</dt>
+                <dd>Ayupov Ilimzhan: all stages of the work</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="track" data-title="Ambience of a Cave" data-reveal>
+            <h2 class="work-title">Ambience of a Cave</h2>
+            <audio controls preload="metadata" aria-label="Ambience of a Cave">
+              <source src="assets/audio/track2.wav" type="audio/wav" />
+            </audio>
+            <dl class="meta">
+              <div>
+                <dt>Concept</dt>
+                <dd>Ambient sounds of a dark cave with echoes and subtle natural elements.</dd>
+              </div>
+              <div>
+                <dt>Tools and techniques</dt>
+                <dd>Software: Audacity. Noise reduction, EQ, and fades.</dd>
+              </div>
+              <div>
+                <dt>Work performed</dt>
+                <dd>Edited the ambience, removed background noise, and applied EQ to enhance clarity.</dd>
+              </div>
+              <div>
+                <dt>Author</dt>
+                <dd>Ayupov Ilimzhan: all stages of the work</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="track" data-title="Keyboard beats" data-reveal>
+            <h2 class="work-title">Keyboard beats</h2>
+            <audio controls preload="metadata" aria-label="Keyboard beats">
+              <source src="assets/audio/track3.wav" type="audio/wav" />
+            </audio>
+            <dl class="meta">
+              <div>
+                <dt>Concept</dt>
+                <dd>A rhythmic composition inspired by the sound of typing on a mechanical keyboard.</dd>
+              </div>
+              <div>
+                <dt>Tools and techniques</dt>
+                <dd>Software: Audacity. Noise reduction, EQ and cuts.</dd>
+              </div>
+              <div>
+                <dt>Work performed</dt>
+                <dd>Edited the keyboard sounds, removed background noise,applied EQ to enhance clarity, and made cuts to create the final composition.</dd>
+              </div>
+              <div>
+                <dt>Author</dt>
+                <dd>Ayupov Ilimzhan: all stages of the work</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+      <div class="wrap">
+        <a class="next" href="3d.html" data-cursor="Go">
+          <small>Next level</small>
+          <span>3D graphics</span>
+        </a>
+        <footer class="foot">
+          <span>SIGNAL. Portfolio by Ayupov Ilimzhan.</span>
+          <a href="index.html">Back to home</a>
+        </footer>
+      </div>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/audio.js"></script>
+  </body>
+</html>

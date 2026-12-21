@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Image editing | SIGNAL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="SIGNAL, home">
+        SIGNAL
+        <span>.</span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="images.html" aria-current="page">Images</a>
+        <a href="video.html">Video</a>
+        <a href="audio.html">Audio</a>
+        <a href="3d.html">3D</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="wrap page-head">
+        <h1>Image editing</h1>
+        <p class="lead">Click any work to open it full window. Press Esc or Close to return.</p>
+      </div>
+      <div class="wrap works">
+        <article class="work-card" data-reveal>
+          <button
+            class="thumb"
+            data-cursor="View"
+            data-full="assets/images/work1.jpg"
+            data-title="Aware Your Comfort"
+            data-alt="Poster: a backlit keyboard with slanted white type beside it, on a violet gradient. Text reads Aware your comfort."
+          >
+            <img
+              src="assets/images/work1-thumb.jpg"
+              alt="Poster: a backlit keyboard with slanted white type beside it, on a violet gradient. Text reads Aware your comfort."
+              loading="lazy"
+            />
+          </button>
+          <h2 class="work-title">Aware Your Comfort</h2>
+          <dl class="meta">
+            <div>
+              <dt>Concept</dt>
+              <dd>
+                Sample concept of convience and comfort of using the internet.
+              </dd>
+            </div>
+            <div>
+              <dt>Tools and techniques</dt>
+              <dd>
+                Software: Photoshop. Layers, gradients, type, lighting and grain effects.
+              </dd>
+            </div>
+            <div>
+              <dt>Work performed</dt>
+              <dd>
+                Cutted the keyboard from the original photo, added gradient background, adjusted lighting and added grain effect.
+              </dd>
+            </div>
+            <div>
+              <dt>Author</dt>
+              <dd>Ayupov Ilimzhan: all stages of the work</dd>
+            </div>
+          </dl>
+        </article>
+        <article class="work-card" data-reveal>
+          <button
+            class="thumb"
+            data-cursor="View"
+            data-full="assets/images/work2.jpg"
+            data-title="Hollow Knight scene"
+            data-alt="Fan art: two small horned characters glowing in a dark cave with pale leaves and three masks at the top."
+          >
+            <img
+              src="assets/images/work2-thumb.jpg"
+              alt="Fan art: two small horned characters glowing in a dark cave with pale leaves and three masks at the top."
+              loading="lazy"
+            />
+          </button>
+          <h2 class="work-title">Hollow Knight scene</h2>
+          <dl class="meta">
+            <div>
+              <dt>Concept</dt>
+              <dd>
+                Fan art that places two characters from Hollow Knight (Team Cherry) in a glowing
+                cave.
+              </dd>
+            </div>
+            <div>
+              <dt>Tools and techniques</dt>
+              <dd>Software: Illustrator. Layers, masks, curves, glow and grading.</dd>
+            </div>
+            <div>
+              <dt>Work performed</dt>
+              <dd>
+                Created the scene with two characters, added glow and grading to create a dark cave
+                atmosphere.
+              </dd>
+            </div>
+            <div>
+              <dt>Author</dt>
+              <dd>Ayupov Ilimzhan: all stages of the work</dd>
+            </div>
+          </dl>
+        </article>
+        <article class="work-card" data-reveal>
+          <button
+            class="thumb"
+            data-cursor="View"
+            data-full="assets/images/work3.jpg"
+            data-title="You Are My Purple Lake"
+            data-alt="Light typographic poster with the title in lilac letters, scattered lyric lines and the artist names at the top."
+          >
+            <img
+              src="assets/images/work3-thumb.jpg"
+              alt="Light typographic poster with the title in lilac letters, scattered lyric lines and the artist names at the top."
+              loading="lazy"
+            />
+          </button>
+          <h2 class="work-title">You Are My Purple Lake</h2>
+          <dl class="meta">
+            <div>
+              <dt>Concept</dt>
+              <dd>
+                A typographic poster for the song Purple Lake by Wave to Earth; lyrics belong to the
+                artist.
+              </dd>
+            </div>
+            <div>
+              <dt>Tools and techniques</dt>
+              <dd>
+                Software: Photoshop. Typography, hierarchy, large outlined letters.
+              </dd>
+            </div>
+            <div>
+              <dt>Work performed</dt>
+              <dd>
+                Created the poster with large outlined letters, scattered lyric lines and a light
+                background. No image was used, only typography and colour.
+              </dd>
+            </div>
+            <div>
+              <dt>Author</dt>
+              <dd>Ayupov Ilimzhan: all stages of the work</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+      <dialog id="lightbox" aria-label="Image viewer">
+        <div class="box">
+          <button class="btn ghost close">Close</button>
+          <img alt="" />
+          <p class="cap muted"></p>
+        </div>
+      </dialog>
+      <div class="wrap">
+        <a class="next" href="video.html" data-cursor="Go">
+          <small>Next level</small>
+          <span>Video editing</span>
+        </a>
+        <footer class="foot">
+          <span>SIGNAL. Portfolio by Ayupov Ilimzhan.</span>
+          <a href="index.html">Back to home</a>
+        </footer>
+      </div>
+    </main>
+    <script src="js/main.js"></script>
+  </body>
+</html>

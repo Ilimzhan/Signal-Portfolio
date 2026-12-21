@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>3D graphics | SIGNAL</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script type="importmap">
+      { "imports": { "three": "./libs/three/three.module.js" } }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="SIGNAL, home">
+        SIGNAL
+        <span>.</span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="images.html">Images</a>
+        <a href="video.html">Video</a>
+        <a href="audio.html">Audio</a>
+        <a href="3d.html" aria-current="page">3D</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="wrap page-head">
+        <h1>3D graphics</h1>
+        <p class="lead">Orbit around each model, zoom in, or reset the camera.</p>
+      </div>
+      <div class="wrap">
+        <div id="viewer" role="group" aria-label="3D viewer">
+          <div id="viewer-status" class="viewer-status" aria-live="polite" hidden></div>
+        </div>
+
+        <div class="viewer-bar">
+          <button
+            class="chip"
+            data-model="assets/models/heart.glb"
+            aria-pressed="true"
+          >
+            Heart
+          </button>
+
+          <button
+            class="chip"
+            data-model="assets/models/sword.glb"
+            aria-pressed="false"
+          >
+            Sword
+          </button>
+
+          <button class="chip" id="spin" aria-pressed="true">Auto-rotate</button>
+          <button class="chip" id="reset">Reset view</button>
+          <span>Drag to rotate. Scroll or pinch to zoom.</span>
+        </div>
+
+        <div class="stack" style="margin-top: 56px">
+          <article data-reveal>
+            <h2 class="work-title">Heart</h2>
+            <dl class="meta">
+              <div>
+                <dt>Concept</dt>
+                <dd>A simple, abstract representation of a heart shape.</dd>
+              </div>
+              <div>
+                <dt>Tools and techniques</dt>
+                <dd>Software: Blender. Modelling, texturing, lighting.</dd>
+              </div>
+              <div>
+                <dt>Work performed</dt>
+                <dd>
+                  Created the heart model, applied textures and materials, set up lighting, and exported as .glb for web viewing.
+                </dd>
+              </div>
+              <div>
+                <dt>Author</dt>
+                <dd>Ilimzhan Ayupov: all stages of the work</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article data-reveal>
+            <h2 class="work-title">Sword</h2>
+            <dl class="meta">
+              <div>
+                <dt>Concept</dt>
+                <dd>A stylized representation of a sword, emphasizing its geometric form and sharp edges.</dd>
+              </div>
+              <div>
+                <dt>Tools and techniques</dt>
+                <dd>Software: Blender. Modelling, texturing, lighting.</dd>
+              </div>
+              <div>
+                <dt>Work performed</dt>
+                <dd>
+                  Created the sword model, applied textures and materials, set up lighting, and exported as .glb for web viewing.
+                </dd>
+              </div>
+              <div>
+                <dt>Author</dt>
+                <dd>Ilimzhan Ayupov: all stages of the work</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <a class="next" href="index.html" data-cursor="Go">
+          <small>Back to start</small>
+          <span>Home</span>
+        </a>
+        <footer class="foot">
+          <span>SIGNAL. Portfolio by Ilimzhan Ayupov.</span>
+          <a href="index.html">Back to home</a>
+        </footer>
+      </div>
+    </main>
+    <script src="js/main.js"></script>
+    <script type="module" src="js/viewer.js"></script>
+  </body>
+</html>
